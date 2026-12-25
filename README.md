@@ -1,2 +1,3 @@
-# Databricks-Machine-Learning-GenAI-RAG-and-AI-Agents
-Databricks Machine Learning, GenAI, RAG and AI Agents practice
+## Databricks Job-Ready Projects
+
+![Course-Thumbnail](./Assets/Course-Thumbnail.png)
